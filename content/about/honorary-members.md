@@ -13,6 +13,23 @@ In 2026 one new Honorary Fellow was announced:
 
 * Prof. dr. Ed Brinksma ([movie by former colleagues](https://youtu.be/Uedcf_t_97s))
 
+{% comment %}
+Picture of the ceremony at the 2026 SEN Symposium:
+
+{% include image-gallery.html folder="/assets/img/honorary-members-2026" %}
+{% endcomment %}
+
+### 2025
+
+In 2025 two new Honorary Fellows were announced:
+
+* Prof. dr. Sjaak Brinkkemper
+* Dr. Frans Beenker
+
+Picture of the ceremony at the 2025 SEN Symposium:
+
+{% include image-gallery.html folder="/assets/img/honorary-members-2025" %}
+
 
 ### 2024
 
