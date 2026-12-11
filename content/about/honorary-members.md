@@ -23,7 +23,7 @@ Picture of the ceremony at the 2026 SEN Symposium:
 
 In 2025 two new Honorary Fellows were announced:
 
-* Prof. dr. Sjaak Brinkkemper
+* Prof. dr. Sjaak Brinkkemper ([movie by former PhD student dr. Slinger Jansen](https://youtu.be/4kC5I4wyCcY))
 * Dr. Frans Beenker
 
 Picture of the ceremony at the 2025 SEN Symposium:
